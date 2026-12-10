@@ -29,6 +29,9 @@ PRODUCT_COPY_FILES += \
 
 $(call soong_config_set_bool,qtidisplay,legacy_cwb_config,true)
 
+# Face unlock
+TARGET_PROVIDES_FACE_UNLOCK_HAL := true
+
 # Fingerprint
 $(call soong_config_set_bool,qtidisplay,oplus_udfps,true)
 
